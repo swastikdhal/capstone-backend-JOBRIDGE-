@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Environment secrets (never push to GitHub!)
+.env
+*.env
+!.env.example
+
+# Build & logs
+dist/
+*.log
+
+# Uploaded test resumes
+backend/uploads/*
+!backend/uploads/.gitkeep
